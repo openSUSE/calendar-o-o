@@ -9,6 +9,14 @@ class ApplicationController < ActionController::Base
   before_action :configure_permitted_parameters, if: :devise_controller?
   before_action :set_timezone
 
+  def after_sign_out_path_for(_resource_or_scope)
+    if (oidc = Rails.configuration.site.dig(:authentication, :omniauth, :openid_connect))
+      "/users/auth/#{oidc[:name]}/logout"
+    else
+      super
+    end
+  end
+
   def set_team
     @team = Team.find_by(slug: params[:team_slug] || params[:slug])
 
