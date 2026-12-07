@@ -21,6 +21,7 @@ Rails.application.routes.draw do
     devise_scope :user do
       delete '/users/sign_out' => 'devise/sessions#destroy', as: :destroy_user_session
     end
+    get '/login', to: 'sessions#new'
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
