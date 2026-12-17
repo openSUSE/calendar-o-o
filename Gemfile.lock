@@ -155,7 +155,7 @@ GEM
       base64
       ice_cube (~> 0.16)
       logger
-    ice_cube (0.17.0)
+    ice_cube (0.18.0)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
@@ -453,7 +453,7 @@ DEPENDENCIES
   haml-rails (~> 3.1)
   haml_lint
   icalendar (~> 2.14)
-  ice_cube (~> 0.17.0)
+  ice_cube (~> 0.18.0)
   importmap-rails
   jbuilder
   kramdown

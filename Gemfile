@@ -60,7 +60,7 @@ gem 'omniauth-rails_csrf_protection'
 gem 'pundit', '~> 2.5'
 
 # Gem that helps with recurrency
-gem 'ice_cube', '~> 0.17.0'
+gem 'ice_cube', '~> 0.18.0'
 
 # Creating icalendar (.ics) files
 gem 'icalendar', '~> 2.14'
