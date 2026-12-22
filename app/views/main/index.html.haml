@@ -1,4 +1,12 @@
 %h1.text-center= Rails.configuration.site[:tagline]
+- if Rails.configuration.site[:hangout_url].present?
+  .text-center.mb-3
+    = link_to(Rails.configuration.site[:hangout_url],
+              class: 'btn btn-primary',
+              target: '_blank', rel: 'noopener noreferrer',
+              title: t('main.hangout_title')) do
+      %i.fas.fa-fw.fa-video
+      = t('main.hangout_link')
 .calendar
   - today = Time.zone.today
   - monday = today.monday
