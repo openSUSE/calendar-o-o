@@ -15,6 +15,8 @@ class Team < ApplicationRecord
 
   validates :slug,
             format: { with: /\A[a-z0-9_-]+\z/, message: I18n.t('format_validation.alphanumeric_with_dashes') }
+  validates :link,
+            format: { with: URI::DEFAULT_PARSER.make_regexp(%w[http https]), allow_blank: true }
 
   COLOR = { pink: '#e83ed4',
             red: '#e01b24',
