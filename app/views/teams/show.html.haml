@@ -13,6 +13,12 @@
         - if policy(@team).destroy?
           = button_to(t('teams.remove'), team_path(@team), method: :delete, form: { class: 'd-inline' },
                                                            class: 'btn btn-danger')
+    - if @team.link.present?
+      .row.g-2.mb-3
+        .col-auto
+          %i.fas.fa-fw.fa-link
+        .col
+          = link_to @team.link, @team.link, target: '_blank', rel: 'noopener noreferrer'
     - @teams_users_in_roles.each do |role, teams_users|
       - limit = 5
       - if role == 'member' && teams_users.size > limit

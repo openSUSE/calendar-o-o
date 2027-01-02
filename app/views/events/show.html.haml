@@ -32,6 +32,10 @@
         %i.fas.fa-fw.fa-user-group
       .col
         = t('events.run_by_html', team: link_to(@event.team.name, team_path(@event.team)))
+        - if @event.team.link.present?
+          .small
+            %i.fas.fa-fw.fa-link
+            = link_to @event.team.link, @event.team.link, target: '_blank', rel: 'noopener noreferrer'
     .row.g-2.mb-2
       .col-auto
         %i.fas.fa-fw.fa-clock
