@@ -7,11 +7,13 @@ development:
   authentication:
     local: true
   theme: openSUSE
+  hangout_url: https://meet.opensuse.org/bar
 
 production:
   program_name: openSUSE Calendar
   tagline: openSUSE Contributor meetings are open for everyone to join
   theme: openSUSE
+  hangout_url: https://meet.opensuse.org/bar
   mail:
     from: calendar@opensuse.org
   authentication:

@@ -54,6 +54,9 @@ en:
   google_calendar: 'Google Calendar'
   copy_ical: 'Copy iCalendar URL'
   log_in: 'Log in'
+  main:
+    hangout_link: 'Join the hangout bar'
+    hangout_title: 'Always-open community room when no events are scheduled'
   alarms:
     not_found: 'Alarm not found'
     created: 'Alarm has been created!'
